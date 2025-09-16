@@ -1,0 +1,11 @@
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+/* .loading {
+  text-align: center;
+  font-size: 1rem;
+  color: #6b7280;
+} */
